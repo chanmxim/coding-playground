@@ -4,6 +4,14 @@ A full-stack Employee Management web application built with **Angular**, **Node.
 
 ---
 
+## Screenshots
+
+![App Screenshot](./screenshots/app/employeeList.png)
+
+[View all screenshots](./screenshots)
+
+---
+
 ## Instructions to Run Locally
 
 1. **Clone the repository**  

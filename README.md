@@ -29,6 +29,10 @@ This repository is a central hub for my development experiments, course exercise
 
 - **Go Fundamentals**: A dedicated space for mastering Go. I use this folder to practice Go's idiomatic approach to software design, focusing on its unique composition, interfaces, and memory management to build clean and efficient applications.
 
+### C
+
+- **[The C Programming Language](./c/c_programming_language)**: Exercises and code examples completed while working through *The C Programming Language* (2nd Edition) by Brian Kernighan and Dennis Ritchie, organized by chapter.
+
 ### LeetCode
 
 - **Problem Solving Practice**: A growing collection of my solutions to LeetCode problems.

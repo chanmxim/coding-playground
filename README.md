@@ -35,4 +35,4 @@ This repository is a central hub for my development experiments, course exercise
 
 ### LeetCode
 
-- **Problem Solving Practice**: A growing collection of my solutions to LeetCode problems.
+- **[Problem Solving Practice](./leetcode)**: A growing collection of my solutions to LeetCode problems.
